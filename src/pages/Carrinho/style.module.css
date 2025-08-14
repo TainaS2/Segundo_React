@@ -1,0 +1,163 @@
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    padding: 3rem 0 2rem 3rem;
+    align-items: center;
+}
+
+.titulo {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #090937;
+
+
+}
+
+.vazio {
+    padding: 20px;
+    text-align: center;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #00000099;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+
+}
+.dcapa{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    width: 140px;
+    height: 200px;
+    opacity: 1;
+    text-decoration: none;
+    color: inherit; 
+    margin-left: 3.5rem;
+    justify-content: center;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 16px;
+    border-bottom: 1px solid #eee;
+    background-color: #F4F4FF;
+}
+
+.dinfo{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap:0.5rem;
+    width: 20%;
+}
+.dinfo h3{
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    color: #090937;
+
+}
+.dinfo p{
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #00000099;
+}
+
+.dpreco{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    padding: 6rem 0rem 0rem 40rem;
+
+}
+.dpreco p{
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6251DD;
+}
+.dbtn{
+    padding: 12rem 1rem 0 0;
+}
+
+.btn{
+    width: 85px;
+    height: 35px;
+    opacity: 1;
+    border-radius: 4px;
+    background: #EF6B4A;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+.dsub{
+    display: flex;
+    height: 150px;
+}
+.dsub h3{
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    color: #090937;
+    padding: 3rem 0 0 65rem;
+}
+.capa {
+    width: 120px;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.remover {
+    width: fit-content;
+    padding: 6px 12px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.remover:hover {
+    text-decoration: underline;
+}
+
+.subtotal {
+    padding: 16px;
+    text-align: right;
+    background-color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border-top: 2px solid #ddd;
+}

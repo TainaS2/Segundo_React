@@ -1,0 +1,134 @@
+.banner {
+    display: flex;
+    width: 1300px;
+    height: 400px;
+    border-radius: 8px;
+    border-width: 1px;
+    padding: 2rem 0 6rem 2rem;
+
+}
+
+.livrosContainer {
+    padding: 0 0 0 1rem;
+}
+
+.generoSection {
+    display: flex;
+    flex-direction: column;
+    max-width: 1340px;
+    height: 264px;
+    top: 652px;
+    left: 60px;
+    border-width: 1px;
+    padding: 0rem 0rem 4rem 0rem;
+}
+
+.generoHeader {
+    width: 1300px;
+    height: 44px;
+    top: 652px;
+    left: 60px;
+    justify-content: space-between;
+    angle: 0 deg;
+    opacity: 1;
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+}
+
+.generoHeader h2 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    color: #090937;
+
+}
+
+.generoHeader a {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    color: #EF6B4A;
+    ;
+}
+
+.livroLista {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    padding: 0 0 0 1rem;
+}
+
+.livroItem {
+    width: 320px;
+    height: 200px;
+    top: 716px;
+    left: 60px;
+    border-width: 1px;
+    opacity: 1;
+    border-radius: 4px;
+    padding: 10px;
+    gap: 10px;
+    background: #F4F4FF;
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: inherit; 
+}
+.livroItem:hover {
+    transform: translateY(-4px);
+}
+
+.livroCapa {
+    width: 120px;
+    height: 180px;
+    opacity: 1;
+    border-radius: 4px;
+    padding: 0 1rem 0 0;
+
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.info h3 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #090937;
+
+
+}
+
+.autor {
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #09093799;
+
+
+}
+
+.preco {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6251DD;
+    padding: 5rem 0 0 0;
+
+}
